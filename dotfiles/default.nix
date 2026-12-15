@@ -9,13 +9,17 @@ let
   modules = lib.filter (it: lib.hasSuffix ".nix" (toString it) && baseNameOf it != "default.nix") (
     lib.filesystem.listFilesRecursive ./modules
   );
+  src = "${./src}";
 in
 {
 
   options.dotfiles = lib.mkOption {
     type = lib.types.attrsOf (
       lib.types.submoduleWith {
-        specialArgs = { inherit pkgs; };
+        specialArgs = {
+          inherit pkgs;
+          inherit src;
+        };
         modules = [
           {
             options.hjem = lib.mkOption {
@@ -30,6 +34,13 @@ in
     default = { };
   };
 
-  config.hjem.users = lib.mapAttrs (_: user: { imports = [ user.hjem ]; }) config.dotfiles;
+  config.hjem.users = lib.mapAttrs (username: cfg: {
+    imports = [ cfg.hjem ];
+    impure = {
+      enable = true;
+      dotsDir = src;
+      dotsDirImpure = "/home/${username}/nix/dotfiles/src";
+    };
+  }) config.dotfiles;
 
 }

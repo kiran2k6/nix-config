@@ -1,4 +1,5 @@
 {
+  inputs,
   username,
   ...
 }:
@@ -7,6 +8,9 @@
 
   hjem = {
     clobberByDefault = true;
+    extraModules = [
+      inputs.hjem-impure.hjemModules.default
+    ];
     users.${username} = {
       enable = true;
       user = username;
