@@ -2,6 +2,7 @@
   config,
   lib,
   pkgs,
+  src,
   ...
 }:
 
@@ -19,7 +20,7 @@ in
       bibata-cursors
     ];
     xdg.config.files = {
-      "hypr/test.txt".text = "test text";
+      "hypr/hyprland.lua".source = "${src}/hypr/hyprland.lua";
     };
   };
 
