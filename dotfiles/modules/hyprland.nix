@@ -18,6 +18,9 @@ in
   config.hjem = lib.mkIf cfg.enable {
     packages = with pkgs; [
       bibata-cursors
+      brightnessctl
+      playerctl
+      wl-clipboard
     ];
     xdg.config.files = {
       "hypr/hyprland.lua".source = "${src}/hypr/hyprland.lua";
