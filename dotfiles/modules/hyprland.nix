@@ -24,6 +24,10 @@ in
     ];
     xdg.config.files = {
       "hypr/hyprland.lua".source = "${src}/hypr/hyprland.lua";
+      "hypr/land/appearance.lua".source = "${src}/hypr/land/appearance.lua";
+      "hypr/land/binds.lua".source = "${src}/hypr/land/binds.lua";
+      "hypr/land/devices.lua".source = "${src}/hypr/land/devices.lua";
+      "hypr/land/misc.lua".source = "${src}/hypr/land/misc.lua";
     };
   };
 
