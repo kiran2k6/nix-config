@@ -11,6 +11,10 @@
       inputs.nixpkgs.follows = "";
       inputs.hjem.follows = "";
     };
+    basix = {
+      url = "github:NotAShelf/Basix";
+      inputs.nixpkgs.follows = "nixpkgs"; # is this required? idk
+    };
   };
   outputs =
     inputs@{ nixpkgs, hjem, ... }:
