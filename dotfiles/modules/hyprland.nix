@@ -3,6 +3,7 @@
   lib,
   pkgs,
   src,
+  theme,
   ...
 }:
 
@@ -28,6 +29,16 @@ in
       "hypr/land/binds.lua".source = "${src}/hypr/land/binds.lua";
       "hypr/land/devices.lua".source = "${src}/hypr/land/devices.lua";
       "hypr/land/misc.lua".source = "${src}/hypr/land/misc.lua";
+      "hypr/land/generated.lua".text = ''
+        hl.config({
+          general = {
+            col = {
+              active_border = "${theme.palette.primary}",
+              inactive_border = "${theme.palette.primary}55"
+            },
+          },
+        })
+      '';
     };
   };
 

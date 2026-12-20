@@ -2,6 +2,7 @@
   config,
   lib,
   pkgs,
+  theme,
   ...
 }:
 
@@ -19,6 +20,7 @@ in
         specialArgs = {
           inherit pkgs;
           inherit src;
+          inherit theme;
         };
         modules = [
           {

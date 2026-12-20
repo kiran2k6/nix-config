@@ -17,20 +17,41 @@
     };
   };
   outputs =
-    inputs@{ nixpkgs, hjem, ... }:
+    inputs@{
+      nixpkgs,
+      hjem,
+      basix,
+      ...
+    }:
     {
       nixosConfigurations = {
-        x515 = nixpkgs.lib.nixosSystem {
-          specialArgs = { inherit inputs; };
-          modules = [
-            hjem.nixosModules.default
+        x515 =
+          let
+            scheme = "catppuccin-mocha";
+            baseTheme = basix.schemeData.base24.${scheme};
+            primary = baseTheme.palette.base0E;
+            secondary = baseTheme.palette.base0D;
+            theme = baseTheme // {
+              palette = {
+                primary = primary;
+                secondary = secondary;
+              };
+            };
+          in
+          nixpkgs.lib.nixosSystem {
+            specialArgs = {
+              inherit inputs;
+              inherit theme;
+            };
+            modules = [
+              hjem.nixosModules.default
 
-            ./dotfiles
-            ./modules
-            ./system/x515
-            ./users/kiran
-          ];
-        };
+              ./dotfiles
+              ./modules
+              ./system/x515
+              ./users/kiran
+            ];
+          };
       };
     };
 }
