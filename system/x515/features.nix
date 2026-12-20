@@ -4,6 +4,9 @@
 
 {
   features = {
+    starship = {
+      enable = true;
+    };
     zsh = {
       enable = true;
       maxHistory = 4000;
