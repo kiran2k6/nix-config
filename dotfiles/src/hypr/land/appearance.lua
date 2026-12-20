@@ -82,6 +82,27 @@ hl.config({
         enabled = true,
         workspace_wraparound = false
     },
+    group = {
+        auto_group = true,
+        drag_into_group = 1,
+        focus_removed_window = true,
+        group_on_movetoworkspace = false,
+        insert_after_current = true,
+        merge_floated_into_tiled_on_groupbar = false,
+        merge_groups_on_drag = true,
+        merge_groups_on_groupbar = true,
+        groupbar = {
+            enabled = true,
+            blur = true,
+            disable_when_only = false,
+            indicator_gap = 0,
+            gaps_in = 2,
+            gaps_out = 5,
+            height = 2,
+            indicator_height = 4,
+            render_titles = false,
+        },
+    },
     misc = {
         close_special_on_empty = true
     },
@@ -106,6 +127,9 @@ hl.animation({ leaf = "windowsMove", enabled = true, speed = 1, spring = "spacia
 hl.animation({ leaf = "workspaces", enabled = true, speed = 1, spring = "spacial", style = "slidefade 10%" })
 hl.animation({ leaf = "workspacesIn", enabled = true, speed = 1, spring = "spacial", style = "slidefade 10%" })
 hl.animation({ leaf = "workspacesOut", enabled = true, speed = 1, spring = "spacial", style = "slidefade 10%" })
+hl.animation({ leaf = "specialWorkspace", enabled = true, speed = 1, spring = "spacial", style = "slidefadevert 10%"})
+hl.animation({ leaf = "specialWorkspaceIn", enabled = true, speed = 1, spring = "spacial", style = "slidefadevert 10%"})
+hl.animation({ leaf = "specialWorkspaceOut", enabled = true, speed = 1, spring = "spacial", style = "slidefadevert 10%"})
 hl.animation({ leaf = "layers", enabled = true, speed = 1, spring = "effects", style = "slide bottom" })
 hl.animation({ leaf = "layersIn", enabled = true, speed = 1, spring = "fast_effects", style = "slide bottom" })
 hl.animation({ leaf = "layersOut", enabled = true, speed = 1, spring = "fast_effects", style = "slide bottom" })
