@@ -31,11 +31,12 @@
             baseTheme = basix.schemeData.base24.${scheme};
             primary = baseTheme.palette.base0E;
             secondary = baseTheme.palette.base0D;
+            palette = baseTheme.palette // {
+              primary = primary;
+              secondary = secondary;
+            };
             theme = baseTheme // {
-              palette = {
-                primary = primary;
-                secondary = secondary;
-              };
+              palette = palette;
             };
           in
           nixpkgs.lib.nixosSystem {
