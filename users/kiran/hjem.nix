@@ -20,6 +20,9 @@
 
   dotfiles.${username} = {
     hyprland.enable = true;
+    kitty = {
+      enable = true;
+    };
   };
 
 }
