@@ -8,11 +8,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795865503,
-        "narHash": "sha256-QFB/YAuQ0VaAhIF7EG95jedyYu3FWsRqo3p+/RN8/mY=",
+        "lastModified": 1797858019,
+        "narHash": "sha256-sS2JvJEOKCAgnWoD2Q/TJq6xJ+ZLAtkFbSBYzQzDLAg=",
         "owner": "NotAShelf",
         "repo": "Basix",
-        "rev": "a456c62c45bb2b4795a861362876db6ec9710912",
+        "rev": "2dab0ce6d5d7d9e0baa2e1ca59e249ded1e71300",
         "type": "github"
       },
       "original": {
@@ -44,11 +44,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797214812,
-        "narHash": "sha256-Np6rVRWsKrhy4C3B97fC1Ru7dQ7I7QHRWbiB+uVxj60=",
+        "lastModified": 1797908924,
+        "narHash": "sha256-olKRa9I/qbBn7Al2xLxLUNc4Bv+vYikOXwHlxkswUTw=",
         "owner": "feel-co",
         "repo": "hjem",
-        "rev": "c16b1c02a27e93e6102c2b4814c521bc5127c652",
+        "rev": "30de372598c69d4e9e60d8dc475b94ade5374f6d",
         "type": "github"
       },
       "original": {
