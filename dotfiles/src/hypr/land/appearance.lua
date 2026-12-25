@@ -108,7 +108,7 @@ hl.config({
     },
     render = {
         new_render_scheduling = true,
-        use_shader_blur_blend = true
+        use_shader_blur_blend = false
     }
 })
 
