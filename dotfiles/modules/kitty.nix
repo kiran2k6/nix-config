@@ -44,7 +44,7 @@ in
         active_tab_background   ${theme.palette.primary}
         inactive_tab_foreground ${theme.palette.base05}
         inactive_tab_background ${theme.palette.base10}
-        tab_bar_background      ${theme.palette.base11}
+        tab_bar_background      ${theme.palette.base00}
 
         # Colors for marks (marked text in the terminal)
         mark1_foreground ${theme.palette.base00}
