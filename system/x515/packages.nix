@@ -14,5 +14,8 @@
     kitty
     rofi
     nautilus
+
+    wl-clipboard
+    hyprscreenshot
   ];
 }
