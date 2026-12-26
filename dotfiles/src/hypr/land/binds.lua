@@ -3,6 +3,7 @@ local mod = "SUPER"         -- Sets "Windows" key as main modifier
 hl.bind(mod .. " + Q", hl.dsp.exec_cmd("kitty"))
 hl.bind(mod .. " + E", hl.dsp.exec_cmd("nautilus"))
 hl.bind(mod .. " + SPACE", hl.dsp.exec_cmd("rofi -show drun"))
+hl.bind(mod .. " + CTRL + S", hl.dsp.exec_cmd("hyprscreenshot"))
 
 hl.bind(mod .. " + F", hl.dsp.window.float({ action = "toggle" }))
 hl.bind(mod .. " + SHIFT + F", hl.dsp.window.fullscreen())
