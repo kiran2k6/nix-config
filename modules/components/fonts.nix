@@ -22,7 +22,7 @@ in
 
   config = {
     fonts = {
-      enableDefaultFonts = cfg.defaults;
+      enableDefaultPackages = cfg.defaults;
       packages = cfg.packages;
     };
   };
