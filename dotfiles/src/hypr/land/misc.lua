@@ -43,7 +43,7 @@ hl.window_rule({
     match = {
         class = "kitty",
     },
-    opacity = 1.0 1.0 1.0
+    opacity = "1.0 1.0 1.0",
 })
 
 -- layer rules
