@@ -7,6 +7,11 @@
 
 let
   cfg = config.components.dconf;
+  defaults = {
+    "org/gnome/desktop/interface" = {
+      color-scheme = (if theme.variant == "dark" then "prefer-dark" else "default");
+    };
+  };
 in
 {
 
@@ -32,15 +37,8 @@ in
         {
           lockAll = cfg.lockOptions;
           settings = lib.mkMerge [
-
-            cfg.settings
-
-            (lib.mkIf cfg.configureDefaults {
-              "org/gnome/desktop/interface" = {
-                color-scheme = (if theme.variant == "dark" then "prefer-dark" else "default");
-              };
-            })
-
+            (cfg.settings)
+            (lib.mkIf cfg.configureDefaults defaults)
           ];
         }
       ];
