@@ -32,3 +32,11 @@ hl.window_rule({
     },
     no_focus = true,
 })
+
+hl.layer_rule({
+    name = "no-animation-on-screenshot-overlay",
+    match = {
+        namespace = "hyprscreenshot",
+    },
+    no_anim = true,
+})
