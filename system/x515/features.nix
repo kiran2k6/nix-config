@@ -6,6 +6,7 @@
   features = {
     starship = {
       enable = true;
+      withZsh = true;
     };
     zsh = {
       enable = true;
