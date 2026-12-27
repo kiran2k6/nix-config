@@ -11,7 +11,7 @@ window {
 
 window#waybar {
   border-radius: 5px;
-  background: @background;
+  background: alpha(@background, 0.9);
   color: @foreground;
 }
 
