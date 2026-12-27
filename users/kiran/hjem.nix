@@ -24,6 +24,7 @@
       startWaybar = true;
     };
     kitty.enable = true;
+    fastfetch.enable = true;
     waybar.enable = true;
   };
 
