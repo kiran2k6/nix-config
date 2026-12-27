@@ -59,6 +59,7 @@ hl.layer_rule({
     match = {
         namespace = "waybar",
     },
+    no_anim = true,
     blur = true,
     ignore_alpha = 0.5, -- quite a high ignore alpha, because the bar is most definitely not less than 50% in opacity under any case
 })
