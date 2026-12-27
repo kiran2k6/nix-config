@@ -35,14 +35,15 @@ window#waybar {
   padding: 0px;
   font-size: 00pt;
   font-weight: bold;
-  min-height: 20px;
-  min-width: 20px;
+  min-height: 22px;
+  min-width: 22px;
   border-radius: 18px;
+  border: 0px;
   color: @background;
   background: @foreground;
 }
 #workspaces button.active {
-  min-width: 40px;
+  min-width: 44px;
   background: @primary;
 }
 
