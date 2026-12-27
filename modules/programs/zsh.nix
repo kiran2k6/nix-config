@@ -115,7 +115,10 @@ in
       ++ cfg.options;
       shellAliases = {
         grep = "${lib.getExe pkgs.ripgrep}";
+        rg = "${lib.getExe pkgs.ripgrep}";
+
         cat = "${lib.getExe pkgs.bat}";
+        bat = "${lib.getExe pkgs.bat}";
 
         l = "ls -AGghl";
 
