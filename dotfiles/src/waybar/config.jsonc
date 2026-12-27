@@ -1,11 +1,14 @@
 {
+  "$schema": "https://raw.githubusercontent.com/Magniquick/waybar-config-schema/main/schema.json",
   "layer": "top",
   "position": "top",
   "height": 40,
   "modules-left": [
-    "clock",
+    "hyprland/workspaces"
   ],
-  "modules-center": [ ],
+  "modules-center": [
+    "clock"
+  ],
   "modules-right": [
     "network",
     "bluetooth",
@@ -16,6 +19,12 @@
   "spacing": 12,
   "start_hidden": false, // why the hell is this an underscore, while the other options are a hifen/dash
   "fixed-center": true,
+  "hyprland/workspaces": {
+    // "format": " ",
+    "persistent-workspaces": {
+      "*": 5
+    }
+  },
   "clock": {
     "interval": 60,
     "format": "{:%I:%M %p | %b %d}",
@@ -31,7 +40,6 @@
   },
   "bluetooth": {
     "tooltip": false,
-    "interval": 60,
     "format": "  ",
     "format-disabled": " 󰂲 ",
     "format-connected": " 󰂱 ({num_connections})",
