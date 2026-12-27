@@ -27,6 +27,11 @@ window#waybar {
   padding-right: 5px;
 }
 
+#clock {
+  margin-left: 4px;
+  margin-right: 4px;
+}
+
 #network.disconnected {
   color: @base08;
 }

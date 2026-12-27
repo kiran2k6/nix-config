@@ -2,10 +2,10 @@
   "layer": "top",
   "position": "top",
   "height": 40,
-  "modules-left": [],
-  "modules-center": [
-    "clock"
+  "modules-left": [
+    "clock",
   ],
+  "modules-center": [ ],
   "modules-right": [
     "network",
     "bluetooth",
