@@ -1,0 +1,78 @@
+@import "colors.css";
+
+* {
+  transition: all 250ms ease-out;  
+}
+
+window {
+  font-family: "IBM Plex Sans", "JetbrainsMono NF";
+  font-size: 14pt;
+}
+
+window#waybar {
+  border-radius: 5px;
+  background: @background;
+  color: @foreground;
+}
+
+.modules-left, .modules-center, .modules-right {
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.modules-left {
+  padding-left: 5px;
+}
+.modules-right {
+  padding-right: 5px;
+}
+
+#network.disconnected {
+  color: @base08;
+}
+#network.wifi {
+  color: @primary;
+}
+#network.ethernet {
+  color: @secondary;
+}
+
+#pulseaudio {
+  color: @primary;
+}
+#pulseaudio.bluetooth {
+  color: @secondary;
+}
+#pulseaudio.low {
+  color: @base09;
+}
+#pulseaudio.unfull {
+  color: @foreground;
+}
+#pulseaudio.muted, #pulseaudio.zero {
+  color: @base08;
+}
+
+#battery {
+  font-size: 10pt;
+  font-weight: bold;
+  margin: 4px;
+  padding-left: 4px;
+  padding-right: 4px;
+  min-width: 24px;
+  border-radius: 4px;
+  color: @background;
+  background: @foreground;
+}
+#battery.full {
+  background: @primary;
+}
+#battery.critical {
+  background: @base08;
+}
+#battery.warning {
+  background: @base09;
+}
+#battery.charging {
+  background: @secondary;
+}

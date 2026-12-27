@@ -1,0 +1,61 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 40,
+  "modules-left": [],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "network",
+    "bluetooth",
+    "pulseaudio",
+    "battery"
+  ],
+  "margin": "5",
+  "spacing": 12,
+  "start_hidden": false, // why the hell is this an underscore, while the other options are a hifen/dash
+  "fixed-center": true,
+  "clock": {
+    "interval": 60,
+    "format": "{:%I:%M %p | %b %d}",
+    "tooltip": false,
+  },
+  "network": {
+    "tooltip": false,
+    "interval": 60,
+    "format": "{icon}",
+    "format-wifi": "   {ssid}",
+    "format-ethernet": "  ",
+    "format-disconnected": "",
+  },
+  "bluetooth": {
+    "tooltip": false,
+    "interval": 60,
+    "format": "  ",
+    "format-disabled": " 󰂲 ",
+    "format-connected": " 󰂱 ({num_connections})",
+  },
+  "pulseaudio": {
+    "tooltip": false,
+    "format": "󰕾  {volume}%",
+    "format-muted": "󰖁  {volume}%",
+    "format-source": " 󰍬  {volume}%",
+    "format-source-muted": " 󰍭  {volume}%",
+    "states": {
+      "unfull": 99, // used to detect when not max volume
+      "low": 20,
+      "zero": 0,
+    }
+  },
+  "battery": {
+    "full-at-plugged": true,
+    "format": "{capacity}",
+    "interval": 60,
+    "tooltip": false,
+    "states": {
+      "warning": 30,
+      "critical": 15,
+    }
+  }
+}
