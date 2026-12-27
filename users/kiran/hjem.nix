@@ -19,7 +19,10 @@
   };
 
   dotfiles.${username} = {
-    hyprland.enable = true;
+    hyprland = {
+      enable = true;
+      startWaybar = true;
+    };
     kitty.enable = true;
     waybar.enable = true;
   };
