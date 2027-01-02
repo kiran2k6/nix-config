@@ -19,6 +19,11 @@
   };
 
   dotfiles.${username} = {
+    helix = {
+      enable = true;
+      betterDefaults = true;
+      nixSupport = true;
+    };
     hyprland = {
       enable = true;
       startWaybar = true;

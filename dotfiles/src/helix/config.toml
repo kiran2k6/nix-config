@@ -1,0 +1,18 @@
+# TODO: support custom themes
+theme = "catppuccin_mocha"
+
+[editor]
+line-number = "relative"
+cursor-shape = { insert = "bar", normal = "block", select = "underline" }
+auto-save = true
+bufferline = "multiple"
+
+[editor.soft-wrap]
+enable = true
+
+[editor.lsp]
+display-messages = true
+display-inlay-hints = true
+
+[editor.indent-guides]
+render = true
